@@ -1,14 +1,39 @@
-[package]
-name = "php2rust-doctrine-instantiator"
-version = "0.1.0"
-edition = "2024"
-license = "MIT"
-publish = false
-description = "Port of doctrine/instantiator"
+[workspace]
+members = ["crates/php2rust-doctrine-instantiator"]
+resolver = "3"
 
-[dependencies]
-php-value = { workspace = true }
-php2rust-doctrine-persistence = { path = "../php2rust-doctrine-persistence" }
+# PHP behaviour crates from php2rust/compatibility-tools, pinned to a
+# commit. The alias keeps `php_value::` in code. To work on both
+# repositories, override the git source with a local path in an
+# uncommitted .cargo/config.toml (see README.md).
+# The DBAL and symfony-console-rs revs below use the same URL and rev, so
+# the build has one php2rust-value and php_value types match.
+[workspace.dependencies]
+php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "ef5903a32e4c895fc8ce210a7f713f05e75d02c6" }
+# symfony/console, for the ORM console commands (Tools/Console), from
+# php2rust/symfony-console-rs (not from symfony-rs).
+# Lints for every member (`[lints] workspace = true`), the same rule set as
+# symfony-rs and php2rust-compatibility-tools.
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# Pedantic lints that only add noise to a port.
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+# AGENTS.md rules: no panics on external input, no stubs or debug
+# output left behind. Tests may unwrap (clippy.toml).
+unwrap_used = "warn"
+expect_used = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "deny"
+print_stdout = "warn"
 
-[lints]
-workspace = true
+# Keep source locations for normal development without full debug symbols.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.test]
+debug = "line-tables-only"

@@ -1,0 +1,6 @@
+# Upstream packages: the Doctrine ORM releases symfony/demo f42980c installs
+# (its composer.lock). doctrine/dbal is php2rust-doctrine-dbal's (a git
+# dependency); it is not fetched here.
+# Checked out at upstream/<package> by scripts/fetch-upstream.sh.
+# package	version	reference	repository
+doctrine/instantiator	2.1.0	23da848e1a2308728fe5fdddabf4be17ff9720c7	https://github.com/doctrine/instantiator.git
