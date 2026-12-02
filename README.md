@@ -21,5 +21,21 @@ documented scope.
 
 An unofficial partial Rust port of [doctrine/instantiator](https://github.com/doctrine/instantiator). The upstream revision and current scope are recorded in `parity/packages.tsv` and the [crate README](crates/php2rust-doctrine-instantiator/README.md).
 
+## Checks
+
+There is no hosted CI. Run every gate locally, from any directory:
+
+```sh
+python scripts/port_check.py
+```
+
+It runs `cargo +nightly fmt --check` (rustfmt.toml has nightly-only options),
+clippy with `-D warnings` (the workspace has no optional features, so
+this covers `--all-features`), `cargo test --workspace --all-features`,
+the script tests and the sources, parity and classes checks.
+It reuses `dev_check.py full`, which runs the same with
+the pinned toolchain's `cargo fmt`. Every check runs even after a
+failure; the failures are listed at the end.
+
 Not affiliated with or endorsed by the Doctrine Project. See LICENSE and LICENSE-UPSTREAM for the MIT licenses and copyright notices.
 
