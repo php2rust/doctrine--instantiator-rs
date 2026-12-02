@@ -3,7 +3,7 @@
 //! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Instantiator.php
 
 use std::collections::HashMap;
-use std::sync::{LazyLock, Once, PoisonError, RwLock};
+use std::sync::{LazyLock, Once, RwLock};
 
 use php_value::Object;
 use php2rust_doctrine_persistence::php_reflection::{
@@ -12,6 +12,7 @@ use php2rust_doctrine_persistence::php_reflection::{
 
 use crate::InstantiatorInterface;
 use crate::exception::{InstantiatorError, InvalidArgumentException, UnexpectedValueException};
+use crate::poison::IgnorePoison;
 
 const NAMESPACE: &str = "Doctrine\\Instantiator\\";
 
@@ -61,6 +62,7 @@ impl Factory {
 static CACHED_INSTANTIATORS: LazyLock<RwLock<HashMap<String, Factory>>> =
     LazyLock::new(|| RwLock::new(HashMap::new()));
 
+/// `Doctrine\Instantiator\Instantiator`.
 #[derive(Debug, Clone, Copy)]
 pub struct Instantiator {
     _private: (),
@@ -73,6 +75,7 @@ impl Default for Instantiator {
 }
 
 impl Instantiator {
+    /// `new Instantiator()`, which also declares the instantiator's classes.
     pub fn new() -> Self {
         declare_classes();
         Self { _private: () }
@@ -83,7 +86,7 @@ impl Instantiator {
         let factory = Self::build_factory(class_name)?;
         CACHED_INSTANTIATORS
             .write()
-            .unwrap_or_else(PoisonError::into_inner)
+            .ignore_poison()
             .insert(class_name.to_owned(), factory.clone());
         factory.call()
     }
@@ -158,7 +161,7 @@ impl InstantiatorInterface for Instantiator {
     fn instantiate(&self, class_name: &str) -> Result<Object, InstantiatorError> {
         let cached = CACHED_INSTANTIATORS
             .read()
-            .unwrap_or_else(PoisonError::into_inner)
+            .ignore_poison()
             .get(class_name)
             .cloned();
         if let Some(factory) = cached {

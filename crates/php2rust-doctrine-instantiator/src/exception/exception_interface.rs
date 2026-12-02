@@ -2,10 +2,12 @@
 //!
 //! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/ExceptionInterface.php
 
+use std::error::Error;
+
 use php_value::Thrown;
 
 /// Base exception marker interface for the instantiator component
-pub trait ExceptionInterface: std::error::Error {
+pub trait ExceptionInterface: Error {
     /// The exception's class name.
     fn class(&self) -> &'static str;
 

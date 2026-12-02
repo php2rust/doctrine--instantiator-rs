@@ -11,6 +11,7 @@
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/InstantiatorTest.php
 
 use std::any::Any;
+use std::ptr;
 use std::sync::{Arc, Mutex, PoisonError};
 
 use php_value::compare::loose_equals;
@@ -90,7 +91,10 @@ fn testInstantiatesSeparateInstances() {
         let instance1 = instantiator.instantiate(&class_name).unwrap();
         let instance2 = instantiator.instantiate(&class_name).unwrap();
 
-        assert!(!Arc::ptr_eq(&instance1, &instance2), "{class_name}");
+        assert!(
+            !ptr::addr_eq(instance1.as_ref(), instance2.as_ref()),
+            "{class_name}"
+        );
         assert!(
             loose_equals(&Value::Object(instance1), &Value::Object(instance2)),
             "{class_name}"
@@ -140,6 +144,10 @@ impl PhpObject for DynamicObject {
         &self.class
     }
 
+    #[expect(
+        clippy::disallowed_methods,
+        reason = "a test object keeps its properties after a panic elsewhere, as a PHP object does"
+    )]
     fn properties(&self) -> PhpArray {
         self.properties
             .lock()
@@ -149,6 +157,10 @@ impl PhpObject for DynamicObject {
 }
 
 #[test]
+#[expect(
+    clippy::disallowed_types,
+    reason = "the class registry's factories and php-value's `Object` are `Arc`s: PHP objects are shared"
+)]
 fn testInstancesAreNotCloned() {
     let instantiator = set_up();
     let class_name = format!("TemporaryClass{}", support::uniqid());

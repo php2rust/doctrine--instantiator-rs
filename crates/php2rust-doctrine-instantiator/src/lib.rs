@@ -16,6 +16,7 @@ struct ReadmeExample;
 pub mod exception;
 mod instantiator;
 mod instantiator_interface;
+mod poison;
 
 pub use instantiator::{Instantiator, declare_classes};
 pub use instantiator_interface::InstantiatorInterface;
