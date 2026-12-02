@@ -15,7 +15,7 @@ path = "tests/main.rs"
 
 [dependencies]
 php-value = { workspace = true }
-php2rust-doctrine-persistence = { git = "https://github.com/php2rust/doctrine--persistence-rs", rev = "ad1ffe6bd63209bd2b3784b477891108ca38b556" }
+php2rust-doctrine-persistence = { git = "https://github.com/php2rust/doctrine--persistence-rs", rev = "4e16b7842a5349f3d5abe45480b09fafd3ef2db1" }
 
 [lints]
 workspace = true
