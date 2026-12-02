@@ -35,6 +35,10 @@ fn constructor() -> MethodInfo {
 }
 
 #[allow(clippy::too_many_lines, reason = "one declaration per class")]
+#[expect(
+    clippy::disallowed_types,
+    reason = "the class registry's factories, enum cases and php-value's `Object` are `Arc`s: PHP objects are shared"
+)]
 pub fn declare_assets() {
     static DECLARED: Once = Once::new();
     DECLARED.call_once(|| {

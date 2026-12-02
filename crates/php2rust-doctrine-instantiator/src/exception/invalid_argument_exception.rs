@@ -2,6 +2,7 @@
 //!
 //! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/InvalidArgumentException.php
 
+use std::error::Error;
 use std::fmt;
 
 use php2rust_doctrine_persistence::php_reflection::{
@@ -17,8 +18,11 @@ pub struct InvalidArgumentException {
 }
 
 impl InvalidArgumentException {
+    /// The PHP class name.
     pub const CLASS: &'static str = "Doctrine\\Instantiator\\Exception\\InvalidArgumentException";
 
+    /// `InvalidArgumentException::fromNonExistingClass($className)`: also
+    /// for an interface or a trait.
     pub fn from_non_existing_class(class_name: &str) -> Self {
         crate::declare_classes();
         if interface_exists(class_name) {
@@ -40,6 +44,7 @@ impl InvalidArgumentException {
         }
     }
 
+    /// `InvalidArgumentException::fromAbstractClass($reflectionClass)`.
     pub fn from_abstract_class(reflection_class: &ReflectionClass) -> Self {
         Self {
             message: format!(
@@ -49,6 +54,7 @@ impl InvalidArgumentException {
         }
     }
 
+    /// `InvalidArgumentException::fromEnum($className)`.
     pub fn from_enum(class_name: &str) -> Self {
         Self {
             message: format!(
@@ -74,4 +80,4 @@ impl fmt::Display for InvalidArgumentException {
     }
 }
 
-impl std::error::Error for InvalidArgumentException {}
+impl Error for InvalidArgumentException {}

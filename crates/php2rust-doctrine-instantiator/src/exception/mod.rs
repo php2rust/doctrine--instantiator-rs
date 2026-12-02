@@ -6,12 +6,12 @@ mod exception_interface;
 mod invalid_argument_exception;
 mod unexpected_value_exception;
 
+use std::error::Error;
 use std::fmt;
-
-use php_value::Thrown;
 
 pub use exception_interface::ExceptionInterface;
 pub use invalid_argument_exception::InvalidArgumentException;
+use php_value::Thrown;
 pub use unexpected_value_exception::UnexpectedValueException;
 
 /// What `instantiate()` throws: one of the instantiator's exceptions, or
@@ -19,8 +19,11 @@ pub use unexpected_value_exception::UnexpectedValueException;
 /// exception a cached un-serialization factory raised later).
 #[derive(Debug, Clone, PartialEq)]
 pub enum InstantiatorError {
+    /// An `InvalidArgumentException`.
     InvalidArgument(InvalidArgumentException),
+    /// An `UnexpectedValueException`.
     UnexpectedValue(UnexpectedValueException),
+    /// What PHP itself threw.
     Thrown(Thrown),
 }
 
@@ -54,7 +57,7 @@ impl fmt::Display for InstantiatorError {
     }
 }
 
-impl std::error::Error for InstantiatorError {}
+impl Error for InstantiatorError {}
 
 impl From<InvalidArgumentException> for InstantiatorError {
     fn from(e: InvalidArgumentException) -> Self {

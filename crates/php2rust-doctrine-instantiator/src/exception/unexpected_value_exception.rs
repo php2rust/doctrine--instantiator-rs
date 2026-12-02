@@ -2,6 +2,7 @@
 //!
 //! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/UnexpectedValueException.php
 
+use std::error::Error;
 use std::fmt;
 
 use php_value::Thrown;
@@ -17,6 +18,7 @@ pub struct UnexpectedValueException {
 }
 
 impl UnexpectedValueException {
+    /// The PHP class name.
     pub const CLASS: &'static str = "Doctrine\\Instantiator\\Exception\\UnexpectedValueException";
 
     /// `$exception` is an `Exception` (not an `Error`), as PHP's parameter
@@ -34,6 +36,8 @@ impl UnexpectedValueException {
         }
     }
 
+    /// `UnexpectedValueException::fromUncleanUnSerialization($reflectionClass,
+    /// $errorString, $errorCode, $errorFile, $errorLine)`.
     pub fn from_unclean_un_serialization(
         reflection_class: &ReflectionClass,
         error_string: &str,
@@ -71,4 +75,4 @@ impl fmt::Display for UnexpectedValueException {
     }
 }
 
-impl std::error::Error for UnexpectedValueException {}
+impl Error for UnexpectedValueException {}
