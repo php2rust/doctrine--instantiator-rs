@@ -7,14 +7,7 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/UnexpectedValueExceptionTest.php
 
-#![allow(
-    clippy::unwrap_used,
-    clippy::expect_used,
-    reason = "test helpers; a panic is a test failure"
-)]
-#![allow(non_snake_case)]
-
-mod support;
+use crate::support;
 
 use php_value::Thrown;
 use php2rust_doctrine_instantiator::exception::{ExceptionInterface, UnexpectedValueException};

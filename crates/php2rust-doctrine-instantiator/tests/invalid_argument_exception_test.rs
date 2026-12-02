@@ -5,14 +5,7 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/InvalidArgumentExceptionTest.php
 
-#![allow(
-    clippy::unwrap_used,
-    clippy::expect_used,
-    reason = "test helpers; a panic is a test failure"
-)]
-#![allow(non_snake_case)]
-
-mod support;
+use crate::support;
 
 use php2rust_doctrine_instantiator::exception::{ExceptionInterface, InvalidArgumentException};
 use php2rust_doctrine_persistence::php_reflection::ReflectionClass;
