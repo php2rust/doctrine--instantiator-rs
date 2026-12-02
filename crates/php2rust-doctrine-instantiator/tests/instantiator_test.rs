@@ -10,8 +10,6 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/InstantiatorTest.php
 
-use crate::support;
-
 use std::any::Any;
 use std::sync::{Arc, Mutex, PoisonError};
 
@@ -22,6 +20,8 @@ use php2rust_doctrine_instantiator::exception::{
 };
 use php2rust_doctrine_instantiator::{Instantiator, InstantiatorInterface};
 use php2rust_doctrine_persistence::php_reflection::{ClassInfo, is_a, register_class};
+
+use crate::support;
 
 const SELF_CLASS: &str = "DoctrineTest\\InstantiatorTest\\InstantiatorTest";
 const NAMESPACE: &str = "DoctrineTest\\InstantiatorTest";

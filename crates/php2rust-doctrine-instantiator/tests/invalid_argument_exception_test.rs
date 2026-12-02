@@ -5,10 +5,10 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/InvalidArgumentExceptionTest.php
 
-use crate::support;
-
 use php2rust_doctrine_instantiator::exception::{ExceptionInterface, InvalidArgumentException};
 use php2rust_doctrine_persistence::php_reflection::ReflectionClass;
+
+use crate::support;
 
 const SELF_CLASS: &str = "DoctrineTest\\InstantiatorTest\\Exception\\InvalidArgumentExceptionTest";
 

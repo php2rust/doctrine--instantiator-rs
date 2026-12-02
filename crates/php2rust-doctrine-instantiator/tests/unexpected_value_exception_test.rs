@@ -7,13 +7,13 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/UnexpectedValueExceptionTest.php
 
-use crate::support;
-
 use php_value::Thrown;
 use php2rust_doctrine_instantiator::exception::{ExceptionInterface, UnexpectedValueException};
 use php2rust_doctrine_persistence::php_reflection::{
     ClassInfo, ReflectionClass, is_a, register_class,
 };
+
+use crate::support;
 
 const SELF_CLASS: &str = "DoctrineTest\\InstantiatorTest\\Exception\\UnexpectedValueExceptionTest";
 
