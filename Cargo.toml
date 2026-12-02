@@ -73,6 +73,10 @@ struct_excessive_bools = "warn"
 # #when-and-how-to-write-documentation: document panics.
 missing_panics_doc = "warn"
 
+# Nursery lints, enabled one at a time (each fixed in its own commit).
+# Derive `Eq` with `PartialEq` where it holds.
+derive_partial_eq_without_eq = "warn"
+
 # Not enabled: exhaustive_enums and exhaustive_structs
 # (#apply-non_exhaustive-to-publicly-exposed-enums). They protect published APIs from
 # breaking changes; these crates are internal (publish = false).
