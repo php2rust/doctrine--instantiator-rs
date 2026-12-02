@@ -17,7 +17,7 @@ pub use unexpected_value_exception::UnexpectedValueException;
 /// What `instantiate()` throws: one of the instantiator's exceptions, or
 /// what PHP itself threw (an `Error` or `ReflectionException`, or an
 /// exception a cached un-serialization factory raised later).
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub enum InstantiatorError {
     /// An `InvalidArgumentException`.
     InvalidArgument(InvalidArgumentException),

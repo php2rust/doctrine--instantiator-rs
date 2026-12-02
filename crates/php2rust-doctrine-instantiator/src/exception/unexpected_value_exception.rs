@@ -11,7 +11,7 @@ use php2rust_doctrine_persistence::php_reflection::ReflectionClass;
 use super::ExceptionInterface;
 
 /// Exception for given parameters causing invalid/unexpected state on instantiation
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub struct UnexpectedValueException {
     message: String,
     previous: Thrown,
