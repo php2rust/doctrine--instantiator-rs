@@ -9,7 +9,7 @@ resolver = "3"
 # The DBAL and symfony-console-rs revs below use the same URL and rev, so
 # the build has one php2rust-value and php_value types match.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "b349f8483401c602788e748664b00086842fdd24" }
+php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "dfcd38a1a2585df7af2ef5957d18c703295615a5" }
 # symfony/console, for the ORM console commands (Tools/Console), from
 # php2rust/symfony-console-rs (not from symfony-rs).
 # Lints for every member (`[lints] workspace = true`), the same rule set as
