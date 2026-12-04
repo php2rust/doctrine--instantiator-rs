@@ -19,7 +19,7 @@ they are not intended to be installed in an existing PHP application as
 package substitutes. Supported behavior is limited to each project's
 documented scope.
 
-An unofficial partial Rust port of [doctrine/instantiator](https://github.com/doctrine/instantiator). The upstream revision and current scope are recorded in `parity/packages.tsv` and the [crate README](crates/php2rust-doctrine-instantiator/README.md).
+An unofficial partial Rust port of [doctrine/instantiator](https://github.com/doctrine/instantiator). The upstream revision and current scope are recorded in `parity/packages.tsv` and the [port notes](docs/port.md).
 
 ## Checks
 
