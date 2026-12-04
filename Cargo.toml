@@ -15,7 +15,7 @@ path = "tests/main.rs"
 
 [dependencies]
 php-value = { workspace = true }
-php2rust-doctrine-persistence = { git = "https://github.com/php2rust/doctrine--persistence-rs", rev = "b4e5ac2b9986dadbfcc13ced3d1b83f9a67a8de5" }
+php2rust-doctrine-persistence = { git = "https://github.com/php2rust/doctrine--persistence-rs", rev = "3e9ed66b42e5e46e5f57a09b22c33a563eabd99e" }
 
 [lints]
 workspace = true
@@ -32,7 +32,7 @@ resolver = "3"
 # The DBAL and ORM ports pin the same URL and rev, so a build that uses
 # them together has one php2rust-value and php_value types match.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "da65435c3cc4152941a20ba433841daa55a65ccc" }
+php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "2d6944ccd51ef40f4f168c7e2a257547aadf1150" }
 # Lints for every member (`[lints] workspace = true`), the same rule set as
 # symfony-rs and php2rust-compatibility-tools.
 # Lints for every member (`[lints] workspace = true`), the same rule set as
