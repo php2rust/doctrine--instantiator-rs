@@ -6,12 +6,10 @@ resolver = "3"
 # commit. The alias keeps `php_value::` in code. To work on both
 # repositories, override the git source with a local path in an
 # uncommitted .cargo/config.toml (see README.md).
-# The DBAL and symfony-console-rs revs below use the same URL and rev, so
-# the build has one php2rust-value and php_value types match.
+# The DBAL and ORM ports pin the same URL and rev, so a build that uses
+# them together has one php2rust-value and php_value types match.
 [workspace.dependencies]
 php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "da65435c3cc4152941a20ba433841daa55a65ccc" }
-# symfony/console, for the ORM console commands (Tools/Console), from
-# php2rust/symfony-console-rs (not from symfony-rs).
 # Lints for every member (`[lints] workspace = true`), the same rule set as
 # symfony-rs and php2rust-compatibility-tools.
 # Lints for every member (`[lints] workspace = true`), the same rule set as
