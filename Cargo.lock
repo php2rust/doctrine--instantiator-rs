@@ -53,7 +53,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 [[package]]
 name = "php2rust-doctrine-collections"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--collections-rs?rev=903abfcf9f00fbeff2dd39e82ad323e7c55da2a3#903abfcf9f00fbeff2dd39e82ad323e7c55da2a3"
+source = "git+https://github.com/php2rust/doctrine--collections-rs?rev=c801f9a3a2b7376a025fd31d67c61fd8170a19d3#c801f9a3a2b7376a025fd31d67c61fd8170a19d3"
 dependencies = [
  "php2rust-value",
 ]
@@ -61,7 +61,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-event-manager"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--event-manager-rs?rev=b8c9371b9664aef4abb002a2dd9aadcfcdb3548c#b8c9371b9664aef4abb002a2dd9aadcfcdb3548c"
+source = "git+https://github.com/php2rust/doctrine--event-manager-rs?rev=6b7b1dc8689e3e58362aaed7c8da9dc87eb80543#6b7b1dc8689e3e58362aaed7c8da9dc87eb80543"
 dependencies = [
  "php2rust-value",
 ]
@@ -77,7 +77,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-persistence"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--persistence-rs?rev=c1fa66e19f84236d7b30f5a940d6af3a0569912a#c1fa66e19f84236d7b30f5a940d6af3a0569912a"
+source = "git+https://github.com/php2rust/doctrine--persistence-rs?rev=14f891002f867230b78c4c6a0ea376981556c73a#14f891002f867230b78c4c6a0ea376981556c73a"
 dependencies = [
  "php2rust-doctrine-collections",
  "php2rust-doctrine-event-manager",
@@ -87,7 +87,7 @@ dependencies = [
 [[package]]
 name = "php2rust-value"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/compatibility-tools?rev=47d3b82fc0d0bde713ac90e853d373c3d00f2808#47d3b82fc0d0bde713ac90e853d373c3d00f2808"
+source = "git+https://github.com/php2rust/compatibility-tools?rev=de8a1f2e478d2f7f24d404535b826650a0827d7f#de8a1f2e478d2f7f24d404535b826650a0827d7f"
 dependencies = [
  "jiff",
 ]
