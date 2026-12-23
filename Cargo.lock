@@ -76,7 +76,7 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 [[package]]
 name = "php2rust-doctrine-collections"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--collections-rs?rev=bea8a1df7129c6f1821fda3c05712f046f416d47#bea8a1df7129c6f1821fda3c05712f046f416d47"
+source = "git+https://github.com/php2rust/doctrine--collections-rs?branch=main#ad947d2b03176ba2582de726bc981fab572df0e3"
 dependencies = [
  "php2rust-doctrine-deprecations",
  "php2rust-value",
@@ -85,7 +85,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-deprecations"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--deprecations-rs?rev=4f1442ca18b8619989a8925be4fc1b0390840e46#4f1442ca18b8619989a8925be4fc1b0390840e46"
+source = "git+https://github.com/php2rust/doctrine--deprecations-rs?branch=main#006b7c95b7af8bda2fadba5fe757f1f05e6dd1f4"
 dependencies = [
  "php2rust-value",
 ]
@@ -93,7 +93,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-event-manager"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--event-manager-rs?rev=9e9c3d51a3ded3ec573ad39039cb7ea94f27f89e#9e9c3d51a3ded3ec573ad39039cb7ea94f27f89e"
+source = "git+https://github.com/php2rust/doctrine--event-manager-rs?branch=main#1c9ac5cc8487ea58d924201aaa6f3af3debb2bbb"
 dependencies = [
  "php2rust-value",
 ]
@@ -109,7 +109,7 @@ dependencies = [
 [[package]]
 name = "php2rust-doctrine-persistence"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--persistence-rs?rev=c74589842d023b89cb5765c7e4d77d6d22b33ed3#c74589842d023b89cb5765c7e4d77d6d22b33ed3"
+source = "git+https://github.com/php2rust/doctrine--persistence-rs?branch=main#e9bb488ebf9c32cf53cc9d6d0d30779c9f713fbf"
 dependencies = [
  "php2rust-doctrine-collections",
  "php2rust-doctrine-deprecations",
@@ -120,7 +120,7 @@ dependencies = [
 [[package]]
 name = "php2rust-value"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/compatibility-tools?rev=caad50e90883b96b4ac9403567726f62843d1e16#caad50e90883b96b4ac9403567726f62843d1e16"
+source = "git+https://github.com/php2rust/compatibility-tools?branch=main#3aebaafd6b981097909dd89b073db0b40e090801"
 dependencies = [
  "getrandom",
  "jiff",
