@@ -5,8 +5,8 @@
 //!
 //! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/InvalidArgumentExceptionTest.php
 
-use php2rust_doctrine_instantiator::exception::{ExceptionInterface, InvalidArgumentException};
-use php2rust_doctrine_persistence::php_reflection::ReflectionClass;
+use php2rs_doctrine_instantiator::exception::{ExceptionInterface, InvalidArgumentException};
+use php2rs_doctrine_persistence::php_reflection::ReflectionClass;
 
 use crate::support;
 

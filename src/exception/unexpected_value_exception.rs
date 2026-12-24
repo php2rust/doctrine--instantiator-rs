@@ -5,8 +5,8 @@
 use std::error::Error;
 use std::fmt;
 
-use php_value::Thrown;
-use php2rust_doctrine_persistence::php_reflection::ReflectionClass;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_doctrine_persistence::php_reflection::ReflectionClass;
 
 use super::ExceptionInterface;
 

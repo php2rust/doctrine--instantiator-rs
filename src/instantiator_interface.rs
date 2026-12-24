@@ -2,7 +2,7 @@
 //!
 //! Upstream: doctrine/instantiator src/Doctrine/Instantiator/InstantiatorInterface.php
 
-use php_value::Object;
+use php2rs_compatibility_tools::value::Object;
 
 use crate::exception::InstantiatorError;
 

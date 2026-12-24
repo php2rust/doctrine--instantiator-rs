@@ -5,8 +5,8 @@
 use std::collections::HashMap;
 use std::sync::{LazyLock, Once, RwLock};
 
-use php_value::{Object, error_handler};
-use php2rust_doctrine_persistence::php_reflection::{
+use php2rs_compatibility_tools::value::{Object, error_handler};
+use php2rs_doctrine_persistence::php_reflection::{
     ClassInfo, ReflectionClass, class_exists, enum_exists, register_class, thrown_is_a,
 };
 

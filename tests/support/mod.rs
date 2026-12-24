@@ -9,9 +9,9 @@
 
 use std::sync::{Arc, Once};
 
-use php_value::object::{ArrayIterator, ArrayObject, EnumCase};
-use php_value::{Object, PhpArray, Thrown};
-use php2rust_doctrine_persistence::php_reflection::{ClassInfo, MethodInfo, register_class};
+use php2rs_compatibility_tools::value::object::{ArrayIterator, ArrayObject, EnumCase};
+use php2rs_compatibility_tools::value::{Object, PhpArray, Thrown};
+use php2rs_doctrine_persistence::php_reflection::{ClassInfo, MethodInfo, register_class};
 
 pub const ASSET: &str = "DoctrineTest\\InstantiatorTestAsset\\";
 

@@ -13,12 +13,12 @@
 use std::sync::Arc;
 use std::sync::atomic::{AtomicUsize, Ordering};
 
-use php_value::error_handler::{self, ErrorLevel};
-use php_value::object::GenericObject;
-use php_value::{Key, Object, PhpArray, Thrown, Value};
-use php2rust_doctrine_instantiator::exception::{ExceptionInterface, InstantiatorError};
-use php2rust_doctrine_instantiator::{Instantiator, InstantiatorInterface};
-use php2rust_doctrine_persistence::php_reflection::{ClassInfo, PropertyInfo, register_class};
+use php2rs_compatibility_tools::value::error_handler::{self, ErrorLevel};
+use php2rs_compatibility_tools::value::object::GenericObject;
+use php2rs_compatibility_tools::value::{Key, Object, PhpArray, Thrown, Value};
+use php2rs_doctrine_instantiator::exception::{ExceptionInterface, InstantiatorError};
+use php2rs_doctrine_instantiator::{Instantiator, InstantiatorInterface};
+use php2rs_doctrine_persistence::php_reflection::{ClassInfo, PropertyInfo, register_class};
 use serde_json::{Value as Json, json};
 
 use crate::support::declare_assets;
