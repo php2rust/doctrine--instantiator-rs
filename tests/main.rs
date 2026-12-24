@@ -16,3 +16,4 @@ mod support;
 mod instantiator_test;
 mod invalid_argument_exception_test;
 mod unexpected_value_exception_test;
+mod vectors;

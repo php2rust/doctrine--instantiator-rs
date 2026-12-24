@@ -5,7 +5,7 @@
 use std::collections::HashMap;
 use std::sync::{LazyLock, Once, RwLock};
 
-use php_value::Object;
+use php_value::{Object, error_handler};
 use php2rust_doctrine_persistence::php_reflection::{
     ClassInfo, ReflectionClass, class_exists, enum_exists, register_class, thrown_is_a,
 };
@@ -116,14 +116,24 @@ impl Instantiator {
         Ok(reflection)
     }
 
-    /// PHP also turns a warning or notice raised while un-serializing into
-    /// `UnexpectedValueException::fromUncleanUnSerialization()`; a blank
-    /// instance here either is made or throws.
+    /// Makes one blank instance. What it throws comes first; an error that
+    /// it raised (`php_value::error_handler`), such as a notice, also
+    /// refuses the class. The error has no PHP file and line.
     fn check_if_un_serialization_is_supported(
         reflection_class: &ReflectionClass,
     ) -> Result<(), InstantiatorError> {
-        match reflection_class.blank_instance() {
-            Ok(_) => Ok(()),
+        let (instance, errors) = error_handler::collect(|| reflection_class.blank_instance());
+        match instance {
+            Ok(_) => errors.last().map_or(Ok(()), |error| {
+                Err(UnexpectedValueException::from_unclean_un_serialization(
+                    reflection_class,
+                    &String::from_utf8_lossy(error.message.as_bytes()),
+                    error.level.constant(),
+                    "native code",
+                    0,
+                )
+                .into())
+            }),
             Err(thrown) if thrown_is_a(&thrown, "Exception") => Err(
                 UnexpectedValueException::from_serialization_triggered_exception(
                     reflection_class,
