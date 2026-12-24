@@ -4,7 +4,7 @@
 
 use std::error::Error;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 /// Base exception marker interface for the instantiator component
 pub trait ExceptionInterface: Error {

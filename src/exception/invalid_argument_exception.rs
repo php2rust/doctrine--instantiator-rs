@@ -5,7 +5,7 @@
 use std::error::Error;
 use std::fmt;
 
-use php2rust_doctrine_persistence::php_reflection::{
+use php2rs_doctrine_persistence::php_reflection::{
     ReflectionClass, interface_exists, trait_exists,
 };
 

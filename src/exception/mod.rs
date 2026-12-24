@@ -11,7 +11,7 @@ use std::fmt;
 
 pub use exception_interface::ExceptionInterface;
 pub use invalid_argument_exception::InvalidArgumentException;
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 pub use unexpected_value_exception::UnexpectedValueException;
 
 /// What `instantiate()` throws: one of the instantiator's exceptions, or

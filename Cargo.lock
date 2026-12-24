@@ -86,57 +86,64 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 
 [[package]]
-name = "php2rust-doctrine-collections"
+name = "php2rs-compatibility-tools"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--collections-rs?branch=main#fac34c106d4e6d49c8197868c9be9a728d1ac88a"
+source = "git+https://github.com/php2rust/compatibility-tools?branch=main#835c496a48499ba805418c70cd3abb87efa3dda7"
 dependencies = [
- "php2rust-doctrine-deprecations",
- "php2rust-value",
+ "getrandom",
+ "jiff",
 ]
 
 [[package]]
-name = "php2rust-doctrine-deprecations"
-version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--deprecations-rs?branch=main#5b9a3b2bc87e8aa643f86806aecd0212c48769c4"
+name = "php2rs-doctrine-collections"
+version = "0.1.0+3.1.0"
+source = "git+https://github.com/php2rust/doctrine--collections-rs?branch=main#27fcc0abfef64dda7dfe4266a054d779b14cc63d"
 dependencies = [
- "php2rust-value",
+ "php2rs-compatibility-tools",
+ "php2rs-doctrine-deprecations",
 ]
 
 [[package]]
-name = "php2rust-doctrine-event-manager"
-version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--event-manager-rs?branch=main#252d133fddf9e667e03de5da3a193e8ceb3c3f0f"
+name = "php2rs-doctrine-deprecations"
+version = "0.1.0+1.1.6"
+source = "git+https://github.com/php2rust/doctrine--deprecations-rs?branch=main#52a2f7b882f98b55e991d106a16174c81a51c612"
 dependencies = [
- "php2rust-value",
+ "php2rs-compatibility-tools",
+]
+
+[[package]]
+name = "php2rs-doctrine-event-manager"
+version = "0.1.0+2.1.1"
+source = "git+https://github.com/php2rust/doctrine--event-manager-rs?branch=main#dc2d956e6d1a8e4a9c0e199a897fcf6df93ed88c"
+dependencies = [
+ "php2rs-compatibility-tools",
+]
+
+[[package]]
+name = "php2rs-doctrine-instantiator"
+version = "0.1.0+2.1.0"
+dependencies = [
+ "php2rs-compatibility-tools",
+ "php2rs-doctrine-persistence",
+ "serde_json",
+]
+
+[[package]]
+name = "php2rs-doctrine-persistence"
+version = "0.1.0+4.2.1"
+source = "git+https://github.com/php2rust/doctrine--persistence-rs?branch=main#35b3ad95519612096821521bf2935df507934fc8"
+dependencies = [
+ "php2rs-compatibility-tools",
+ "php2rs-doctrine-collections",
+ "php2rs-doctrine-deprecations",
+ "php2rs-doctrine-event-manager",
 ]
 
 [[package]]
 name = "php2rust-doctrine-instantiator"
 version = "0.1.0"
 dependencies = [
- "php2rust-doctrine-persistence",
- "php2rust-value",
- "serde_json",
-]
-
-[[package]]
-name = "php2rust-doctrine-persistence"
-version = "0.1.0"
-source = "git+https://github.com/php2rust/doctrine--persistence-rs?branch=main#ab324ff6388239bbfc98dcbd2c39c596158e1255"
-dependencies = [
- "php2rust-doctrine-collections",
- "php2rust-doctrine-deprecations",
- "php2rust-doctrine-event-manager",
- "php2rust-value",
-]
-
-[[package]]
-name = "php2rust-value"
-version = "0.1.0"
-source = "git+https://github.com/php2rust/compatibility-tools?branch=main#b56c0644848c9854c04d5e368a50a6bd38d996cb"
-dependencies = [
- "getrandom",
- "jiff",
+ "php2rs-doctrine-instantiator",
 ]
 
 [[package]]

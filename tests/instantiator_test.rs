@@ -14,13 +14,14 @@ use std::any::Any;
 use std::ptr;
 use std::sync::{Arc, Mutex, PoisonError};
 
-use php_value::compare::loose_equals;
-use php_value::{Key, PhpArray, PhpObject, Value};
-use php2rust_doctrine_instantiator::exception::{
+use php2rs_compatibility_tools::value as php_value;
+use php2rs_compatibility_tools::value::compare::loose_equals;
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpObject, Value};
+use php2rs_doctrine_instantiator::exception::{
     InstantiatorError, InvalidArgumentException, UnexpectedValueException,
 };
-use php2rust_doctrine_instantiator::{Instantiator, InstantiatorInterface};
-use php2rust_doctrine_persistence::php_reflection::{ClassInfo, is_a, register_class};
+use php2rs_doctrine_instantiator::{Instantiator, InstantiatorInterface};
+use php2rs_doctrine_persistence::php_reflection::{ClassInfo, is_a, register_class};
 
 use crate::support;
 

@@ -1,19 +1,19 @@
 # Doctrine Instantiator
 
-Private workspace crate: a port of `doctrine/instantiator` 2.1.0
+A port of `doctrine/instantiator` 2.1.0
 (`23da848e`). MIT; Doctrine source and tests copyright the Doctrine
 Project. Unofficial, not affiliated with or endorsed by Doctrine.
 
 Classes are the ones declared in persistence's class registry
-(`php2rust_doctrine_persistence::php_reflection`); a class says how its
+(`php2rs_doctrine_persistence::php_reflection`); a class says how its
 blank instance is made with `ClassInfo::new_instance()`, or gets a
 `GenericObject` with its public defaults.
 
 ```rust
-use php2rust_doctrine_instantiator::exception::ExceptionInterface;
-use php2rust_doctrine_instantiator::{Instantiator, InstantiatorInterface};
-use php2rust_doctrine_persistence::php_reflection::{ClassInfo, PropertyInfo, register_class};
-use php_value::{Key, Value};
+use php2rs_doctrine_instantiator::exception::ExceptionInterface;
+use php2rs_doctrine_instantiator::{Instantiator, InstantiatorInterface};
+use php2rs_doctrine_persistence::php_reflection::{ClassInfo, PropertyInfo, register_class};
+use php2rs_compatibility_tools::value::{Key, Value};
 
 register_class(
     ClassInfo::class("App\\Entity\\User")
