@@ -1,0 +1,611 @@
+{
+    "php": "8.4.27",
+    "cases": [
+        {
+            "name": "App\\Plain",
+            "results": [
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                },
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "app\\PLAIN",
+            "results": [
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                },
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "\\App\\Plain",
+            "results": [
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                },
+                {
+                    "object": "App\\Plain",
+                    "properties": {
+                        "name": "anonymous",
+                        "list": [
+                            1,
+                            2
+                        ]
+                    }
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "App\\FinalPlain",
+            "results": [
+                {
+                    "object": "App\\FinalPlain",
+                    "properties": {
+                        "name": null
+                    }
+                },
+                {
+                    "object": "App\\FinalPlain",
+                    "properties": {
+                        "name": null
+                    }
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "App\\UncloneablePlain",
+            "results": [
+                {
+                    "object": "App\\UncloneablePlain",
+                    "properties": {
+                        "clones": 0
+                    }
+                },
+                {
+                    "object": "App\\UncloneablePlain",
+                    "properties": {
+                        "clones": 0
+                    }
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "App\\AbstractPlain",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "app\\abstractplain",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "\\App\\AbstractPlain",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\AbstractPlain\" is abstract, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\PlainInterface",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"App\\PlainInterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"App\\PlainInterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "app\\plaininterface",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"app\\plaininterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"app\\plaininterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "\\App\\PlainInterface",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"\\App\\PlainInterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"\\App\\PlainInterface\" is an interface, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\PlainTrait",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"App\\PlainTrait\" is a trait, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"App\\PlainTrait\" is a trait, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "app\\plaintrait",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"app\\plaintrait\" is a trait, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided type \"app\\plaintrait\" is a trait, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\PlainEnum",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\PlainEnum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\PlainEnum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "app\\plainenum",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"app\\plainenum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"app\\plainenum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "\\App\\PlainEnum",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\App\\PlainEnum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\App\\PlainEnum\" is an enum, and cannot be instantiated",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\Missing",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\Missing\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\Missing\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "\\App\\Missing",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\App\\Missing\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\App\\Missing\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": " App\\Plain",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \" App\\Plain\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \" App\\Plain\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\Plain ",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\Plain \" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"App\\Plain \" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "\\\\App\\Plain",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\\\App\\Plain\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\InvalidArgumentException",
+                        "message": "The provided class \"\\\\App\\Plain\" does not exist",
+                        "code": 0
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\FinalInternalChild",
+            "results": [
+                {
+                    "object": "App\\FinalInternalChild",
+                    "properties": {}
+                },
+                {
+                    "object": "App\\FinalInternalChild",
+                    "properties": {}
+                }
+            ],
+            "same": false
+        },
+        {
+            "name": "App\\ThrowsException",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\UnexpectedValueException",
+                        "message": "An exception was raised while trying to instantiate an instance of \"App\\ThrowsException\" via un-serialization",
+                        "code": 0
+                    },
+                    "previous": {
+                        "class": "DomainException",
+                        "message": "no wakeup",
+                        "code": 7
+                    }
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\UnexpectedValueException",
+                        "message": "An exception was raised while trying to instantiate an instance of \"App\\ThrowsException\" via un-serialization",
+                        "code": 0
+                    },
+                    "previous": {
+                        "class": "DomainException",
+                        "message": "no wakeup",
+                        "code": 7
+                    }
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\ThrowsError",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Error",
+                        "message": "an error",
+                        "code": 8
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "Error",
+                        "message": "an error",
+                        "code": 8
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\ThrowsLater",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "DomainException",
+                        "message": "the second time",
+                        "code": 9
+                    },
+                    "previous": null
+                },
+                {
+                    "thrown": {
+                        "class": "DomainException",
+                        "message": "the second time",
+                        "code": 9
+                    },
+                    "previous": null
+                }
+            ],
+            "same": null
+        },
+        {
+            "name": "App\\RaisesNotice",
+            "results": [
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\UnexpectedValueException",
+                        "message": "Could not produce an instance of \"App\\RaisesNotice\" via un-serialization, since an error was triggered in file \"FILE\" at line \"LINE\"",
+                        "code": 0
+                    },
+                    "previous": {
+                        "class": "Exception",
+                        "message": "a notice",
+                        "code": 1024
+                    }
+                },
+                {
+                    "thrown": {
+                        "class": "Doctrine\\Instantiator\\Exception\\UnexpectedValueException",
+                        "message": "Could not produce an instance of \"App\\RaisesNotice\" via un-serialization, since an error was triggered in file \"FILE\" at line \"LINE\"",
+                        "code": 0
+                    },
+                    "previous": {
+                        "class": "Exception",
+                        "message": "a notice",
+                        "code": 1024
+                    }
+                }
+            ],
+            "same": null
+        }
+    ]
+}
