@@ -88,7 +88,7 @@ checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 [[package]]
 name = "php2rs-compatibility-tools"
 version = "0.1.0"
-source = "git+https://github.com/php2rust/compatibility-tools?branch=main#835c496a48499ba805418c70cd3abb87efa3dda7"
+source = "git+https://github.com/php2rust/compatibility-tools?branch=main#9c22f0b3fd234a56b0e730c5f63917718284b735"
 dependencies = [
  "getrandom",
  "jiff",
@@ -121,7 +121,7 @@ dependencies = [
 
 [[package]]
 name = "php2rs-doctrine-instantiator"
-version = "0.1.0+2.1.0"
+version = "0.1.0+2.2.0"
 dependencies = [
  "php2rs-compatibility-tools",
  "php2rs-doctrine-persistence",

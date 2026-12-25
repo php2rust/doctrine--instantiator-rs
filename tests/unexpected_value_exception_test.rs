@@ -1,11 +1,11 @@
 //! UnexpectedValueExceptionTest.php at doctrine/instantiator
-//! 23da848e1a2308728fe5fdddabf4be17ff9720c7. Names and assertions are
+//! bf3870fbe25c1b5f4febaf281be76d1e2d86df30. Names and assertions are
 //! PHPUnit's. `new ReflectionClass($this)` reflects the test class, which
 //! is declared in the class registry here; a thrown object is a
 //! `php_value::Thrown` (class, message and code), so `assertSame()` on
 //! the previous exception compares those.
 //!
-//! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/UnexpectedValueExceptionTest.php
+//! Upstream: doctrine/instantiator tests/InstantiatorTest/Exception/UnexpectedValueExceptionTest.php
 
 use php2rs_compatibility_tools::value::Thrown;
 use php2rs_doctrine_instantiator::exception::{ExceptionInterface, UnexpectedValueException};

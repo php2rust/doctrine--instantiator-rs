@@ -1,9 +1,9 @@
 //! InvalidArgumentExceptionTest.php at doctrine/instantiator
-//! 23da848e1a2308728fe5fdddabf4be17ff9720c7. Names and assertions are
+//! bf3870fbe25c1b5f4febaf281be76d1e2d86df30. Names and assertions are
 //! PHPUnit's; the assets are declared in the class registry
 //! (`support::declare_assets()`).
 //!
-//! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/Exception/InvalidArgumentExceptionTest.php
+//! Upstream: doctrine/instantiator tests/InstantiatorTest/Exception/InvalidArgumentExceptionTest.php
 
 use php2rs_doctrine_instantiator::exception::{ExceptionInterface, InvalidArgumentException};
 use php2rs_doctrine_persistence::php_reflection::ReflectionClass;

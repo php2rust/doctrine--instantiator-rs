@@ -1,6 +1,6 @@
 //! `Instantiator`.
 //!
-//! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Instantiator.php
+//! Upstream: doctrine/instantiator src/Instantiator.php
 
 use std::collections::HashMap;
 use std::sync::{LazyLock, Once, RwLock};

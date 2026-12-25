@@ -102,7 +102,7 @@ namespace {
 
     error_reporting(E_ALL & ~E_DEPRECATED);
 
-    $src = dirname(__DIR__, 2) . '/upstream/doctrine/instantiator/src/Doctrine/Instantiator/';
+    $src = dirname(__DIR__, 2) . '/upstream/doctrine/instantiator/src/';
     require $src . 'InstantiatorInterface.php';
     require $src . 'Exception/ExceptionInterface.php';
     require $src . 'Exception/InvalidArgumentException.php';

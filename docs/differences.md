@@ -1,7 +1,7 @@
 # Differences from PHP
 
 This is the complete list of the known differences between `php2rs-doctrine-instantiator` and
-`doctrine/instantiator` 2.1.0. Each one has its reason, and the test that fixes the behaviour
+`doctrine/instantiator` 2.2.0. Each one has its reason, and the test that fixes the behaviour
 of the port. "Types" in the last column means that the compiler enforces it.
 
 Review: tests and source compared with the PHP source on 2026-12-24

@@ -1,6 +1,6 @@
 //! `ExceptionInterface`.
 //!
-//! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/ExceptionInterface.php
+//! Upstream: doctrine/instantiator src/Exception/ExceptionInterface.php
 
 use std::error::Error;
 

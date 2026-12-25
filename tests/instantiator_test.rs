@@ -1,5 +1,5 @@
 //! InstantiatorTest.php at doctrine/instantiator
-//! 23da848e1a2308728fe5fdddabf4be17ff9720c7. Names, providers and
+//! bf3870fbe25c1b5f4febaf281be76d1e2d86df30. Names, providers and
 //! assertions are PHPUnit's; a provider's rows run in one test, labelled.
 //! The assets, and the PHP classes they extend, are declared in the class
 //! registry (`support::declare_assets()`); `PDORow` is declared as PHP
@@ -8,7 +8,7 @@
 //! `testInstancesAreNotCloned()` is a class declared at run time, whose
 //! blank instance takes dynamic properties.
 //!
-//! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTest/InstantiatorTest.php
+//! Upstream: doctrine/instantiator tests/InstantiatorTest/InstantiatorTest.php
 
 use std::any::Any;
 use std::ptr;
