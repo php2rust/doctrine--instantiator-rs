@@ -1,6 +1,6 @@
 //! `UnexpectedValueException`.
 //!
-//! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/UnexpectedValueException.php
+//! Upstream: doctrine/instantiator src/Exception/UnexpectedValueException.php
 
 use std::error::Error;
 use std::fmt;

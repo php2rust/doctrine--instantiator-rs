@@ -1,6 +1,6 @@
 //! `InvalidArgumentException`.
 //!
-//! Upstream: doctrine/instantiator src/Doctrine/Instantiator/Exception/InvalidArgumentException.php
+//! Upstream: doctrine/instantiator src/Exception/InvalidArgumentException.php
 
 use std::error::Error;
 use std::fmt;

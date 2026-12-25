@@ -1,7 +1,7 @@
 # Doctrine Instantiator
 
-A port of `doctrine/instantiator` 2.1.0
-(`23da848e`). MIT; Doctrine source and tests copyright the Doctrine
+A port of `doctrine/instantiator` 2.2.0
+(`bf3870fb`). MIT; Doctrine source and tests copyright the Doctrine
 Project. Unofficial, not affiliated with or endorsed by Doctrine.
 
 Classes are the ones declared in persistence's class registry

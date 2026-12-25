@@ -1,6 +1,6 @@
 //! `InstantiatorInterface`.
 //!
-//! Upstream: doctrine/instantiator src/Doctrine/Instantiator/InstantiatorInterface.php
+//! Upstream: doctrine/instantiator src/InstantiatorInterface.php
 
 use php2rs_compatibility_tools::value::Object;
 

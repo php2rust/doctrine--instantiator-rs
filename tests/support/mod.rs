@@ -1,9 +1,9 @@
-//! The test assets of tests/DoctrineTest/InstantiatorTestAsset, declared
+//! The test assets of tests/InstantiatorTestAsset, declared
 //! in the class registry as PHP declares them (abstract, final, parent,
 //! interfaces), and stand-ins for the PHP classes they extend (internal
 //! classes, here declared by the test with the flags PHP gives them).
 //!
-//! Upstream: doctrine/instantiator tests/DoctrineTest/InstantiatorTestAsset/AbstractClassAsset.php tests/DoctrineTest/InstantiatorTestAsset/ArrayObjectAsset.php tests/DoctrineTest/InstantiatorTestAsset/ExceptionAsset.php tests/DoctrineTest/InstantiatorTestAsset/FinalExceptionAsset.php tests/DoctrineTest/InstantiatorTestAsset/PharExceptionAsset.php tests/DoctrineTest/InstantiatorTestAsset/SerializableArrayObjectAsset.php tests/DoctrineTest/InstantiatorTestAsset/SerializableFinalInternalChildAsset.php tests/DoctrineTest/InstantiatorTestAsset/SimpleEnumAsset.php tests/DoctrineTest/InstantiatorTestAsset/SimpleSerializableAsset.php tests/DoctrineTest/InstantiatorTestAsset/SimpleTraitAsset.php tests/DoctrineTest/InstantiatorTestAsset/UnCloneableAsset.php tests/DoctrineTest/InstantiatorTestAsset/UnserializeExceptionArrayObjectAsset.php tests/DoctrineTest/InstantiatorTestAsset/WakeUpNoticesAsset.php tests/DoctrineTest/InstantiatorTestAsset/XMLReaderAsset.php
+//! Upstream: doctrine/instantiator tests/InstantiatorTestAsset/AbstractClassAsset.php tests/InstantiatorTestAsset/ArrayObjectAsset.php tests/InstantiatorTestAsset/ExceptionAsset.php tests/InstantiatorTestAsset/FinalExceptionAsset.php tests/InstantiatorTestAsset/PharExceptionAsset.php tests/InstantiatorTestAsset/SerializableArrayObjectAsset.php tests/InstantiatorTestAsset/SerializableFinalInternalChildAsset.php tests/InstantiatorTestAsset/SimpleEnumAsset.php tests/InstantiatorTestAsset/SimpleSerializableAsset.php tests/InstantiatorTestAsset/SimpleTraitAsset.php tests/InstantiatorTestAsset/UnCloneableAsset.php tests/InstantiatorTestAsset/UnserializeExceptionArrayObjectAsset.php tests/InstantiatorTestAsset/WakeUpNoticesAsset.php tests/InstantiatorTestAsset/XMLReaderAsset.php
 
 #![allow(dead_code, reason = "each test file uses part of the assets")]
 
